@@ -1,0 +1,37 @@
+{
+  "name": "wellnamed",
+  "version": "0.1.0",
+  "description": "Zero-dependency Node.js toolkit to research, grade, and monitor business names: domains (RDAP + WHOIS), trademarks (USPTO + TMview), handles, history, and report cards.",
+  "author": "Jamin Giersbach",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asleepwithdreams/wellnamed.git"
+  },
+  "homepage": "https://github.com/asleepwithdreams/wellnamed#readme",
+  "bugs": {
+    "url": "https://github.com/asleepwithdreams/wellnamed/issues"
+  },
+  "keywords": [
+    "domain-availability",
+    "rdap",
+    "whois",
+    "trademark",
+    "naming",
+    "cli",
+    "zero-dependencies"
+  ],
+  "type": "module",
+  "bin": {
+    "domain-check": "./src/check.js",
+    "name-quality": "./src/quality.js"
+  },
+  "scripts": {
+    "check": "node src/check.js",
+    "quality": "node src/quality.js",
+    "test": "node --test test/*.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
